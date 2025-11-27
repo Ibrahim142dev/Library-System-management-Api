@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\LibrarySystemApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{17F4E3CA-E163-4051-8FAE-E201084521B2}|LibrarySystemApi\\LibrarySystemApi.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\librarysystemapi\\librarysystemapi\\dal\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F4E3CA-E163-4051-8FAE-E201084521B2}|LibrarySystemApi\\LibrarySystemApi.csproj|solutionrelative:librarysystemapi\\dal\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F4E3CA-E163-4051-8FAE-E201084521B2}|LibrarySystemApi\\LibrarySystemApi.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\librarysystemapi\\librarysystemapi\\dal\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F4E3CA-E163-4051-8FAE-E201084521B2}|LibrarySystemApi\\LibrarySystemApi.csproj|solutionrelative:librarysystemapi\\dal\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F4E3CA-E163-4051-8FAE-E201084521B2}|LibrarySystemApi\\LibrarySystemApi.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\librarysystemapi\\librarysystemapi\\mapper\\domainprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F4E3CA-E163-4051-8FAE-E201084521B2}|LibrarySystemApi\\LibrarySystemApi.csproj|solutionrelative:librarysystemapi\\mapper\\domainprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F4E3CA-E163-4051-8FAE-E201084521B2}|LibrarySystemApi\\LibrarySystemApi.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\librarysystemapi\\librarysystemapi\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F4E3CA-E163-4051-8FAE-E201084521B2}|LibrarySystemApi\\LibrarySystemApi.csproj|solutionrelative:librarysystemapi\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F4E3CA-E163-4051-8FAE-E201084521B2}|LibrarySystemApi\\LibrarySystemApi.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\librarysystemapi\\librarysystemapi\\dal\\librarydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F4E3CA-E163-4051-8FAE-E201084521B2}|LibrarySystemApi\\LibrarySystemApi.csproj|solutionrelative:librarysystemapi\\dal\\librarydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F4E3CA-E163-4051-8FAE-E201084521B2}|LibrarySystemApi\\LibrarySystemApi.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\librarysystemapi\\librarysystemapi\\controllers\\authcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F4E3CA-E163-4051-8FAE-E201084521B2}|LibrarySystemApi\\LibrarySystemApi.csproj|solutionrelative:librarysystemapi\\controllers\\authcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F4E3CA-E163-4051-8FAE-E201084521B2}|LibrarySystemApi\\LibrarySystemApi.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\librarysystemapi\\librarysystemapi\\dal\\entity\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F4E3CA-E163-4051-8FAE-E201084521B2}|LibrarySystemApi\\LibrarySystemApi.csproj|solutionrelative:librarysystemapi\\dal\\entity\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F4E3CA-E163-4051-8FAE-E201084521B2}|LibrarySystemApi\\LibrarySystemApi.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\librarysystemapi\\librarysystemapi\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F4E3CA-E163-4051-8FAE-E201084521B2}|LibrarySystemApi\\LibrarySystemApi.csproj|solutionrelative:librarysystemapi\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F4E3CA-E163-4051-8FAE-E201084521B2}|LibrarySystemApi\\LibrarySystemApi.csproj|c:\\users\\giga byte\\onedrive\\desktop\\backend\\librarysystemapi\\librarysystemapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F4E3CA-E163-4051-8FAE-E201084521B2}|LibrarySystemApi\\LibrarySystemApi.csproj|solutionrelative:librarysystemapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DomainProfile.cs",
+              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\LibrarySystemApi\\LibrarySystemApi\\Mapper\\DomainProfile.cs",
+              "RelativeDocumentMoniker": "LibrarySystemApi\\Mapper\\DomainProfile.cs",
+              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\LibrarySystemApi\\LibrarySystemApi\\Mapper\\DomainProfile.cs",
+              "RelativeToolTip": "LibrarySystemApi\\Mapper\\DomainProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T22:59:35.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthorController.cs",
+              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\LibrarySystemApi\\LibrarySystemApi\\Controllers\\AuthorController.cs",
+              "RelativeDocumentMoniker": "LibrarySystemApi\\Controllers\\AuthorController.cs",
+              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\LibrarySystemApi\\LibrarySystemApi\\Controllers\\AuthorController.cs",
+              "RelativeToolTip": "LibrarySystemApi\\Controllers\\AuthorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T22:29:29.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController .cs",
+              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\LibrarySystemApi\\LibrarySystemApi\\Controllers\\AuthController .cs",
+              "RelativeDocumentMoniker": "LibrarySystemApi\\Controllers\\AuthController .cs",
+              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\LibrarySystemApi\\LibrarySystemApi\\Controllers\\AuthController .cs",
+              "RelativeToolTip": "LibrarySystemApi\\Controllers\\AuthController .cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAuwEUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:52:51.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LibraryDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\LibrarySystemApi\\LibrarySystemApi\\DAL\\LibraryDbContext.cs",
+              "RelativeDocumentMoniker": "LibrarySystemApi\\DAL\\LibraryDbContext.cs",
+              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\LibrarySystemApi\\LibrarySystemApi\\DAL\\LibraryDbContext.cs",
+              "RelativeToolTip": "LibrarySystemApi\\DAL\\LibraryDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:34:32.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\LibrarySystemApi\\LibrarySystemApi\\DAL\\Entity\\AppUser.cs",
+              "RelativeDocumentMoniker": "LibrarySystemApi\\DAL\\Entity\\AppUser.cs",
+              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\LibrarySystemApi\\LibrarySystemApi\\DAL\\Entity\\AppUser.cs",
+              "RelativeToolTip": "LibrarySystemApi\\DAL\\Entity\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:12:38.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\LibrarySystemApi\\LibrarySystemApi\\DAL\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "LibrarySystemApi\\DAL\\DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\LibrarySystemApi\\LibrarySystemApi\\DAL\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "LibrarySystemApi\\DAL\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:50:40.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\LibrarySystemApi\\LibrarySystemApi\\DAL\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "LibrarySystemApi\\DAL\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\LibrarySystemApi\\LibrarySystemApi\\DAL\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "LibrarySystemApi\\DAL\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:50:48.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoanController.cs",
+              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\LibrarySystemApi\\LibrarySystemApi\\Controllers\\LoanController.cs",
+              "RelativeDocumentMoniker": "LibrarySystemApi\\Controllers\\LoanController.cs",
+              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\LibrarySystemApi\\LibrarySystemApi\\Controllers\\LoanController.cs",
+              "RelativeToolTip": "LibrarySystemApi\\Controllers\\LoanController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T22:28:41.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\LibrarySystemApi\\LibrarySystemApi\\Program.cs",
+              "RelativeDocumentMoniker": "LibrarySystemApi\\Program.cs",
+              "ToolTip": "C:\\Users\\giga byte\\OneDrive\\Desktop\\BackEnd\\LibrarySystemApi\\LibrarySystemApi\\Program.cs",
+              "RelativeToolTip": "LibrarySystemApi\\Program.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAuwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T20:55:40.64Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
